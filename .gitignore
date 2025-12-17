@@ -1,0 +1,16 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-lock.yaml
+
+# Build output
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Data
+server/data/
+
